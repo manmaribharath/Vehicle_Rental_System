@@ -1,0 +1,19 @@
+{
+  "overview": "BikeRide Rentals is a bike rental platform where admins manage the full inventory — adding bikes with images, pricing, and stock — while users browse available bikes and complete bookings with a mock payment flow.",
+  "features": [
+    "Admin login with username/password (admin/admin123)",
+    "Empty inventory on start — admin adds all bikes",
+    "Add/edit/delete bikes with image URL, pricing tiers, stock quantity, and description",
+    "User browse and booking flow with checkout and mock payment",
+    "Dark mode with neon green accents, mobile-responsive"
+  ],
+  "category": "marketplace",
+  "tags": [
+    "bike-rental",
+    "admin-dashboard",
+    "inventory-management",
+    "booking",
+    "dark-mode"
+  ],
+  "last_updated": "2026-04-08T11:35:01.593Z"
+}
